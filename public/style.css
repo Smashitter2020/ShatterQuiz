@@ -1,0 +1,82 @@
+@import url("https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700");
+* {
+  box-sizing: border-box;
+  font-family: "Open Sans", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+body {
+  padding: 40px;
+  overflow-x: hidden;
+}
+.title {
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.choices {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 10px;
+  padding: 40px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  border-radius: 4px;
+}
+.choice {
+  padding: 20px;
+  border-radius: 4px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  width: 100%;
+  background: white;
+  user-select: none;
+  cursor: grab;
+  touch-action: none;
+}
+
+.dropzones {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.dropzone {
+  width: 100%;
+  border-radius: 4px;
+}
+.dropzone .label {
+  padding-inline: 20px;
+  padding-top: 20px;
+  font-weight: bold;
+  text-align: center;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+.dropzone-answers {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-radius: 4px;
+  min-height: 100px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+#result {
+  padding: 20px;
+  border-radius: 4px;
+  margin-top: 20px;
+}
+
+#submitBtn {
+  appearance: none;
+  padding: 10px 15px;
+  font-size: 16px;
+  border: none;
+  outline: none;
+  background: #2E7D32;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 20px;
+}

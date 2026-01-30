@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shatter Quiz</title>
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+  <h2 class="title">Shatter Quiz</h2>
+  <p style="margin-bottom: 24px;">Drag the choices in the correct zone.</p>
+  <div class="choices">
+    <div class="choice" data-draggable-answer="A">Testing segments without APK export</div>
+    <div class="choice" data-draggable-answer="B">Smash Hit Blender Tools</div>
+    <div class="choice" data-draggable-answer="A">IP address required for segments</div>
+    <div class="choice" data-draggable-answer="B">Creating segments for Smash Hit</div>
+    <div class="choice" data-draggable-answer="B">Intergration with Blender</div>
+    <div class="choice" data-draggable-answer="A">Must be connected to Quick Test Server</div>
+  </div>
+  <div class="dropzones">
+    <div class="dropzone">
+      <div class="label">Shatter Client</div>
+      <div class="dropzone-answers" data-draggable-answer="A"></div>
+    </div>
+    <div class="dropzone">
+      <div class="label">Shatter OSS</div>
+      <div class="dropzone-answers" data-draggable-answer="B"></div>
+    </div>
+  </div>
+  <button id="submitBtn">Submit answers</button>
+  <p id="result"></p>
+  <script src="script.js" type="module"></script>
+</body>
+</html>
